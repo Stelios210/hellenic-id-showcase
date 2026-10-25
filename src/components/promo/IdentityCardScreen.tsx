@@ -101,14 +101,14 @@ export function IdentityCardScreen({ data }: { data: CardData }) {
         </div>
         <div className="pl-[62px] pt-[20px]">
           <div className="text-[27px] text-promo-ink/75">{data.primaryLabel}</div>
-          <div className="mt-[6px] font-promo-mono text-[58px] font-bold tracking-wider">{data.primaryValue}</div>
+          <div className="mt-[6px] font-promo-mono text-[56px] font-bold whitespace-nowrap tracking-wider">{data.primaryValue}</div>
           <div className="mt-[22px] text-[27px] text-promo-ink/75">{data.secondaryLabel}</div>
           <div className="mt-[2px] font-promo-mono text-[36px] tracking-wider">{data.secondaryValue}</div>
         </div>
       </div>
 
       {/* portrait */}
-      <div className="absolute left-[388px] top-[160px] h-[290px] w-[290px] overflow-hidden rounded-[22px] bg-promo-ink p-[8px] shadow-promo-card">
+      <div className="absolute left-[478px] top-[160px] h-[300px] w-[300px] overflow-hidden rounded-[22px] bg-promo-ink p-[8px] shadow-promo-card">
         <img src={portrait} alt="Δείγμα φωτογραφίας" className="h-full w-full rounded-[16px] object-cover" />
       </div>
 
@@ -118,11 +118,11 @@ export function IdentityCardScreen({ data }: { data: CardData }) {
       </div>
 
       {/* buttons */}
-      <div className="relative px-[86px] pt-[92px]">
+      <div className="relative px-[90px] pt-[96px]">
         <div className="grid grid-cols-2 gap-[22px]">
           <button className="promo-btn h-[94px] justify-start gap-[18px] px-[26px]">
             <WalletIcon />
-            <span className="text-left text-[22px] leading-[1.15]">
+            <span className="whitespace-nowrap text-left text-[24px] leading-[1.15]">
               Προσθήκη στο
               <br />
               <b className="text-[25px]">Wallet</b>
@@ -144,7 +144,7 @@ export function IdentityCardScreen({ data }: { data: CardData }) {
           {data.fields.map((f) => (
             <div key={f.label} className="border-b border-promo-ink/40 pb-[18px] pt-[28px]">
               <div className="text-[26px] uppercase text-promo-label">{f.label}</div>
-              <div className="font-promo-cond text-[56px] uppercase leading-[1.05] tracking-wide">{f.value}</div>
+              <div className="font-promo-cond text-[62px] uppercase leading-[1.05] tracking-wide">{f.value}</div>
             </div>
           ))}
         </div>
