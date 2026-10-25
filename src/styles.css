@@ -220,3 +220,12 @@
   --color-wallet-line: var(--wallet-line);
   --color-wallet-good: var(--wallet-good);
 }
+
+/* Deeper coral for wallet tiles: white text needs more contrast than the
+   promo header's dusty salmon can give it. */
+:root {
+  --wallet-licence: oklch(0.58 0.12 25);
+}
+@theme inline {
+  --color-wallet-licence: var(--wallet-licence);
+}

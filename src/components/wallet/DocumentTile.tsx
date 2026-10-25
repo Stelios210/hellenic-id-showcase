@@ -13,7 +13,7 @@ export function DocumentTile({ doc }: { doc: WalletDocument }) {
     >
       <span
         aria-hidden
-        className={cn("absolute inset-0", doc.tone === "id" ? "bg-promo-id" : "bg-promo-licence")}
+        className={cn("absolute inset-0", doc.tone === "id" ? "bg-promo-id" : "bg-wallet-licence")}
       />
       <span aria-hidden className="promo-halftone opacity-25" />
 
@@ -29,7 +29,7 @@ export function DocumentTile({ doc }: { doc: WalletDocument }) {
         {doc.primaryValue}
       </span>
       <span className="relative mt-[10px] flex items-baseline gap-[10px] text-[15px]">
-        <span className="text-promo-ink/75">{doc.secondaryLabel}</span>
+        <span className="text-promo-ink/85">{doc.secondaryLabel}</span>
         <span className="font-medium">{doc.secondaryValue}</span>
       </span>
     </Link>
