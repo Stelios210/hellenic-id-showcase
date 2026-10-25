@@ -229,3 +229,11 @@
 @theme inline {
   --color-wallet-licence: var(--wallet-licence);
 }
+
+/* Same for the identity tile: the promo blue is too light for white text. */
+:root {
+  --wallet-id: oklch(0.5 0.13 258);
+}
+@theme inline {
+  --color-wallet-id: var(--wallet-id);
+}
