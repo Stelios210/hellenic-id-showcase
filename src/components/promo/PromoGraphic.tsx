@@ -63,7 +63,7 @@ export function PromoGraphic() {
                 <span key={l} className="block">{l}</span>
               ))}
             </h2>
-            <PhoneMockup className="left-[-14px] top-[372px] -rotate-[4deg]">
+            <PhoneMockup className="left-[4px] top-[372px] -rotate-[4deg]">
               <IdentityCardScreen data={c.data} />
             </PhoneMockup>
           </section>
