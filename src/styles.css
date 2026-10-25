@@ -206,3 +206,17 @@
   box-shadow: 0 6px 14px -6px oklch(0.1 0.05 260 / 0.5);
   font-family: var(--font-promo);
 }
+
+/* ---------- Wallet UI tokens ---------- */
+:root {
+  --wallet-surface: oklch(0.29 0.11 260);
+  --wallet-surface-2: oklch(0.24 0.09 260);
+  --wallet-line: oklch(0.75 0.06 260 / 0.22);
+  --wallet-good: oklch(0.78 0.14 160);
+}
+@theme inline {
+  --color-wallet-surface: var(--wallet-surface);
+  --color-wallet-surface-2: var(--wallet-surface-2);
+  --color-wallet-line: var(--wallet-line);
+  --color-wallet-good: var(--wallet-good);
+}
