@@ -36,10 +36,19 @@ export function AppFrame({
         </div>
       </header>
 
-      <main className={cn("mx-auto w-full max-w-[520px] px-5 pb-32", className)}>{children}</main>
+      <main
+        className={cn("mx-auto w-full px-5 pb-32", wide ? "max-w-[980px]" : "max-w-[520px]", className)}
+      >
+        {children}
+      </main>
 
       <nav className="fixed inset-x-0 bottom-0 border-t border-wallet-line bg-wallet-surface-2/95 backdrop-blur">
-        <div className="mx-auto flex w-full max-w-[520px] items-stretch justify-around py-1">
+        <div
+          className={cn(
+            "mx-auto flex w-full items-stretch justify-around py-1",
+            wide ? "max-w-[980px]" : "max-w-[520px]",
+          )}
+        >
           <Link to="/" className="flex flex-col items-center gap-[3px] px-5 py-2 text-[12px]">
             {({ isActive }) => (
               <>

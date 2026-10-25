@@ -1,5 +1,5 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowLeft } from "lucide-react";
+import { createFileRoute } from "@tanstack/react-router";
+import { AppFrame } from "@/components/wallet/AppFrame";
 import { PromoGraphic } from "@/components/promo/PromoGraphic";
 
 export const Route = createFileRoute("/promo")({
@@ -24,17 +24,11 @@ export const Route = createFileRoute("/promo")({
 
 function Promo() {
   return (
-    <main className="min-h-screen bg-promo-stage p-4">
+    <AppFrame wide className="pt-2">
       <h1 className="sr-only">Ψηφιακή ταυτότητα και άδεια οδήγησης</h1>
-      <div className="mx-auto w-full max-w-[920px]">
-        <Link to="/" className="mb-3 inline-flex items-center gap-2 text-[14px] text-promo-label">
-          <ArrowLeft className="h-[18px] w-[18px]" />
-          Πίσω στο πορτοφόλι
-        </Link>
-        <div className="w-full shadow-promo-phone">
-          <PromoGraphic />
-        </div>
+      <div className="w-full overflow-hidden rounded-[22px] shadow-promo-phone">
+        <PromoGraphic />
       </div>
-    </main>
+    </AppFrame>
   );
 }
