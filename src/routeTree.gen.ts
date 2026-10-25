@@ -10,33 +10,63 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as PromoRouteImport } from './routes/promo'
+import { Route as EggrafoIdRouteImport } from './routes/eggrafo.$id'
+import { Route as QrIdRouteImport } from './routes/qr.$id'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PromoRoute = PromoRouteImport.update({
+  id: '/promo',
+  path: '/promo',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EggrafoIdRoute = EggrafoIdRouteImport.update({
+  id: '/eggrafo/$id',
+  path: '/eggrafo/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const QrIdRoute = QrIdRouteImport.update({
+  id: '/qr/$id',
+  path: '/qr/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/promo': typeof PromoRoute
+  '/eggrafo/$id': typeof EggrafoIdRoute
+  '/qr/$id': typeof QrIdRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/promo': typeof PromoRoute
+  '/eggrafo/$id': typeof EggrafoIdRoute
+  '/qr/$id': typeof QrIdRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/promo': typeof PromoRoute
+  '/eggrafo/$id': typeof EggrafoIdRoute
+  '/qr/$id': typeof QrIdRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths: '/' | '/promo' | '/eggrafo/$id' | '/qr/$id'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to: '/' | '/promo' | '/eggrafo/$id' | '/qr/$id'
+  id: '__root__' | '/' | '/promo' | '/eggrafo/$id' | '/qr/$id'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  PromoRoute: typeof PromoRoute
+  EggrafoIdRoute: typeof EggrafoIdRoute
+  QrIdRoute: typeof QrIdRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +78,35 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/promo': {
+      id: '/promo'
+      path: '/promo'
+      fullPath: '/promo'
+      preLoaderRoute: typeof PromoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/eggrafo/$id': {
+      id: '/eggrafo/$id'
+      path: '/eggrafo/$id'
+      fullPath: '/eggrafo/$id'
+      preLoaderRoute: typeof EggrafoIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/qr/$id': {
+      id: '/qr/$id'
+      path: '/qr/$id'
+      fullPath: '/qr/$id'
+      preLoaderRoute: typeof QrIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  PromoRoute: PromoRoute,
+  EggrafoIdRoute: EggrafoIdRoute,
+  QrIdRoute: QrIdRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
