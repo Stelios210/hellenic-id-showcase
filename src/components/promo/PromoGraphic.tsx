@@ -46,7 +46,7 @@ export function PromoGraphic() {
   useEffect(() => {
     const el = wrap.current;
     if (!el) return;
-    const ro = new ResizeObserver(([e]) => setScale(e.contentRect.width / W));
+    const ro = new ResizeObserver((entries) => setScale((entries[0]?.contentRect.width ?? W) / W));
     ro.observe(el);
     return () => ro.disconnect();
   }, []);

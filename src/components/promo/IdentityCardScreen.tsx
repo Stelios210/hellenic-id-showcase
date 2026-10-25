@@ -28,7 +28,7 @@ function QrGlyph({ size = 52 }: { size?: number }) {
   return (
     <svg viewBox="0 0 14 14" width={size} height={size}>
       {[0, 1, 2].map((i) => {
-        const [x, y] = [[0, 0], [9, 0], [0, 9]][i];
+        const [x, y] = ([[0, 0], [9, 0], [0, 9]] as const)[i as 0 | 1 | 2];
         return (
           <g key={i} fill="currentColor">
             <path d={`M${x} ${y}h5v5h-5z M${x + 1} ${y + 1}v3h3v-3z`} fillRule="evenodd" />
