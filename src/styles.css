@@ -142,3 +142,67 @@
     color: var(--color-foreground);
   }
 }
+
+/* ---------- Promo graphic tokens ---------- */
+:root {
+  --promo-navy: oklch(0.27 0.09 258);
+  --promo-dark: oklch(0.33 0.12 260);
+  --promo-royal: oklch(0.37 0.15 262);
+  --promo-bright: oklch(0.52 0.21 262);
+  --promo-ink: oklch(1 0 0);
+  --promo-label: oklch(0.85 0.05 250);
+  --promo-id: oklch(0.67 0.1 250);
+  --promo-licence: oklch(0.73 0.08 18);
+  --promo-panel: oklch(0.34 0.13 262);
+  --promo-line: oklch(0.6 0.12 258 / 0.22);
+  --promo-frame: oklch(0.1 0 0);
+  --promo-speaker: oklch(0.25 0 0);
+  --promo-btn-text: oklch(0.15 0.02 260);
+  --promo-btn-border: oklch(0.82 0.01 260);
+}
+@theme inline {
+  --color-promo-ink: var(--promo-ink);
+  --color-promo-label: var(--promo-label);
+  --color-promo-id: var(--promo-id);
+  --color-promo-licence: var(--promo-licence);
+  --color-promo-panel: var(--promo-panel);
+  --color-promo-frame: var(--promo-frame);
+  --color-promo-speaker: var(--promo-speaker);
+  --color-promo-stage: var(--promo-navy);
+  --font-promo: "Roboto", "Noto Sans", sans-serif;
+  --font-promo-mono: "Roboto Mono", monospace;
+  --font-promo-cond: "Roboto Condensed", "Roboto", sans-serif;
+  --shadow-promo-phone: 0 40px 80px -20px oklch(0.1 0.05 260 / 0.7);
+  --shadow-promo-card: 0 10px 24px -6px oklch(0.15 0.05 260 / 0.45);
+}
+.promo-half {
+  background:
+    radial-gradient(120% 70% at 50% 0%, var(--promo-navy) 0%, transparent 70%),
+    linear-gradient(90deg, var(--promo-dark), var(--promo-royal) 55%, var(--promo-dark));
+}
+.promo-halftone {
+  position: absolute; inset: 0;
+  background-image: radial-gradient(circle, var(--promo-bright) 0 3.5px, transparent 4.5px);
+  background-size: 22px 22px;
+  opacity: .55;
+  -webkit-mask-image: radial-gradient(60% 22% at 72% 14%, #000 0%, transparent 100%),
+    radial-gradient(18% 40% at 2% 70%, #000 0%, transparent 100%);
+  mask-image: radial-gradient(60% 22% at 72% 14%, #000 0%, transparent 100%),
+    radial-gradient(18% 40% at 2% 70%, #000 0%, transparent 100%);
+  transform: rotate(-18deg) scale(1.3);
+}
+.promo-edge-dots {
+  position: absolute; inset: 0;
+  background-image: radial-gradient(circle, var(--promo-bright) 0 4px, transparent 5px);
+  background-size: 30px 30px;
+  opacity: .35;
+  -webkit-mask-image: linear-gradient(90deg, #000 0, transparent 70px, transparent calc(100% - 50px), #000 100%);
+  mask-image: linear-gradient(90deg, #000 0, transparent 70px, transparent calc(100% - 50px), #000 100%);
+}
+.promo-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--promo-ink); color: var(--promo-btn-text);
+  border: 2px solid var(--promo-btn-border); border-radius: 18px;
+  box-shadow: 0 6px 14px -6px oklch(0.1 0.05 260 / 0.5);
+  font-family: var(--font-promo);
+}
