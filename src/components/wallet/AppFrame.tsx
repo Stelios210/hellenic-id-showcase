@@ -7,10 +7,12 @@ export function AppFrame({
   children,
   className = "",
   showBack = false,
+  wide = false,
 }: {
   children: ReactNode;
   className?: string;
   showBack?: boolean;
+  wide?: boolean;
 }) {
   return (
     <div className="min-h-screen bg-promo-stage font-promo text-promo-ink">

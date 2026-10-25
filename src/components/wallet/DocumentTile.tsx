@@ -29,7 +29,7 @@ export function DocumentTile({ doc }: { doc: WalletDocument }) {
         {doc.primaryValue}
       </span>
       <span className="relative mt-[10px] flex items-baseline gap-[10px] text-[15px]">
-        <span className="text-promo-label">{doc.secondaryLabel}</span>
+        <span className="text-promo-ink/75">{doc.secondaryLabel}</span>
         <span className="font-medium">{doc.secondaryValue}</span>
       </span>
     </Link>
