@@ -42,7 +42,7 @@ export function AppFrame({
         {children}
       </main>
 
-      <nav className="fixed inset-x-0 bottom-0 border-t border-wallet-line bg-wallet-surface-2/95 backdrop-blur">
+      <nav className="fixed inset-x-0 bottom-0 border-t border-wallet-line bg-wallet-surface-2">
         <div
           className={cn(
             "mx-auto flex w-full items-stretch justify-around py-1",
