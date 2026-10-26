@@ -7,5 +7,5 @@
   - [x] Promo graphic kept at /promo
 - [x] Check the running app in a browser at phone size
 - [x] Contrast pass: tile colours darkened so white text passes WCAG AA
-- [ ] Match wallet screens to public gov.gr Wallet visual references, retaining demo identification
-- [ ] Verify document navigation, privacy controls and QR screen on mobile and desktop
+- [x] Match wallet screens to public gov.gr Wallet visual references, retaining demo identification (public references do not establish pixel-perfect parity)
+- [x] Verify document navigation, privacy controls and QR screen on mobile and desktop
