@@ -266,7 +266,6 @@
   --color-wallet-accent: var(--wallet-accent);
 }
 .wallet-shell { position: relative; background: var(--wallet-shell); }
-.wallet-demo { padding: 7px 8px; text-align: center; font-size: 9px; color: var(--wallet-label); background: var(--wallet-background); }
 .wallet-wordmark { font-size: 25px; font-weight: 700; white-space: nowrap; }
 .wallet-wordmark span { color: var(--wallet-accent); }
 .wallet-wordmark small { font-size: 13px; font-weight: 400; }
