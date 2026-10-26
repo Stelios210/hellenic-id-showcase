@@ -40,7 +40,7 @@ export const documents: WalletDocument[] = [
     heading: ["Δελτίο αστυνομικής", "ταυτότητας"],
     primaryLabel: "Αριθμός:",
     primaryValue: "ΠΜ 150906",
-    secondaryLabel: "Εκδόθηκε:",
+    secondaryLabel: "Ημ. Έκδοσης:",
     secondaryValue: "14/06/2018",
     fields: [...holderFields, { label: "ΟΝΟΜΑ ΠΑΤΕΡΑ", value: "ΑΝΤΩΝΙΟΣ" }],
     qrPayload: "GR-ID|PM150906|PAPADOPOULOS|PETROS|1976-05-31|SIG-9F4C2A7E",
