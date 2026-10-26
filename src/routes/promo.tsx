@@ -24,7 +24,7 @@ export const Route = createFileRoute("/promo")({
 
 function Promo() {
   return (
-    <AppFrame wide className="pt-2">
+    <AppFrame wide className="px-5 pt-2">
       <h1 className="sr-only">Ψηφιακή ταυτότητα και άδεια οδήγησης</h1>
       <div className="w-full overflow-hidden rounded-[22px] shadow-promo-phone">
         <PromoGraphic />
