@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useRef, useState } from "react";
-import { Car, ChevronRight, Eye, Plus, Ticket, HeartPulse, X } from "lucide-react";
+import { Car, ChevronRight, Eye, Plus, Ticket, HeartPulse } from "lucide-react";
 import { AppFrame } from "@/components/wallet/AppFrame";
 import { DocumentTile } from "@/components/wallet/DocumentTile";
 import { Button } from "@/components/ui/button";

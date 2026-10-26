@@ -11,7 +11,7 @@ export function QrPanel({
   return (
     <div
       className={cn(
-        "grid place-items-center rounded-[26px] bg-promo-ink p-[26px] text-promo-frame shadow-promo-card",
+        "grid place-items-center rounded-[4px] bg-wallet-paper p-[26px] text-wallet-dark",
         className,
       )}
     >
