@@ -1,6 +1,36 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useRef, useState } from "react";
-import { Car, ChevronRight, Eye, Plus, Ticket, HeartPulse } from "lucide-react";
+import { ChevronRight, Eye, Plus } from "lucide-react";
+
+const inbox = [
+  { title: "Αντίγραφο ψηφιακής ταυτότητας - Copy of digital police ID", date: "14/06/2025" },
+  { title: "Ειδικό σήμα κυκλοφορίας οχήματος στο δακτύλιο", date: "23/05/2025" },
+  { title: "Βεβαίωση Διαθεσιμότητας", date: "23/05/2025" },
+];
+
+function TicketIcon() {
+  return <svg viewBox="0 0 48 48" aria-hidden="true" className="wallet-svc-ticket">
+    <g fill="none" stroke="currentColor" strokeWidth="3" strokeLinejoin="round">
+      <path d="M6 16 26 6l4 6a4 4 0 0 0 5 3l3 6-20 10-3-6a4 4 0 0 0-3-6z" />
+      <path d="M14 22h26v6a4 4 0 0 0 0 8v6H14v-6a4 4 0 0 0 0-8z" />
+      <path d="M22 28h12M22 35h8" />
+    </g>
+  </svg>;
+}
+function MyAutoIcon() {
+  return <svg viewBox="0 0 48 48" aria-hidden="true">
+    <circle cx="24" cy="24" r="21" className="wallet-svc-myauto" />
+    <text x="24" y="22" textAnchor="middle" fontSize="13" fontWeight="700" className="wallet-svc-text">my</text>
+    <path d="M15 33l2-5h14l2 5v3H15z" className="wallet-svc-text" />
+    <circle cx="19" cy="36" r="2" className="wallet-svc-myauto" /><circle cx="29" cy="36" r="2" className="wallet-svc-myauto" />
+  </svg>;
+}
+function InsuranceIcon() {
+  const c = ["wallet-hex-1","wallet-hex-2","wallet-hex-3","wallet-hex-4","wallet-hex-5","wallet-hex-6"];
+  return <svg viewBox="0 0 48 48" aria-hidden="true">
+    {c.map((cls, i) => <path key={cls} className={cls} d="M24 24 L24 4 L41.3 14 Z" transform={`rotate(${i * 60} 24 24)`} />)}
+  </svg>;
+}
 import { AppFrame } from "@/components/wallet/AppFrame";
 import { DocumentTile } from "@/components/wallet/DocumentTile";
 import { Button } from "@/components/ui/button";
@@ -39,19 +69,21 @@ function WalletHome() {
     </div>
     <div className="px-4">
       <Button variant="outline" className="wallet-personal-number" onClick={() => setService("Προσωπικός αριθμός")}><span>Προσωπικός αριθμός</span><Eye className="ml-auto" /></Button>
-      <div className="wallet-section-heading"><h2>Το πορτοφόλι μου</h2><Button variant="ghost" className="wallet-small-link" onClick={() => setService("Το πορτοφόλι μου")}>Προβολή<ChevronRight /></Button></div>
+      <div className="wallet-section-heading"><h2>My wallet</h2><Button variant="ghost" className="wallet-small-link" onClick={() => setService("My wallet")}>Προβολή<ChevronRight /></Button></div>
       <div className="grid grid-cols-3 gap-4 pb-6">
-        {[{label:"Εισιτήρια",Icon:Ticket},{label:"My auto",Icon:Car},{label:"Ασφαλιστική ικανότητα",Icon:HeartPulse}].map(({label,Icon}) => <Button key={label} variant="ghost" className="wallet-service" onClick={() => setService(label)}><span className="wallet-service-icon"><Icon /></span><span>{label}</span></Button>)}
+        {[{label:"Εισιτήρια",Icon:TicketIcon},{label:"My auto",Icon:MyAutoIcon},{label:"Ασφαλιστική ικανότητα",Icon:InsuranceIcon}].map(({label,Icon}) => <Button key={label} variant="ghost" className="wallet-service" onClick={() => setService(label)}><span className="wallet-service-icon"><Icon /></span><span>{label}</span></Button>)}
       </div>
     </div>
     <section className="wallet-band">
       <div className="wallet-section-heading"><h2>Η θυρίδα μου</h2><Button variant="ghost" className="wallet-small-link" onClick={() => setService("Η θυρίδα μου")}>Προβολή<ChevronRight /></Button></div>
-      <div className="wallet-empty-inbox">Δεν υπάρχουν έγγραφα στη θυρίδα.</div>
+      <div className="wallet-tab-row">
+        {inbox.map(item => <Button key={item.title} variant="outline" className="wallet-tab" onClick={() => setService(item.title)}><span>{item.title}</span><small>{item.date} - Σε ισχύ</small></Button>)}
+      </div>
     </section>
     <section className="wallet-band">
-      <div className="wallet-section-heading"><h2>Επίκαιρες υπηρεσίες</h2></div>
-      <div className="grid grid-cols-2 gap-3">
-        {["Έκδοση Προσωπικού αριθμού", "Εθνικό Μητρώο Επικοινωνίας"].map(label => <Button key={label} variant="outline" className="wallet-service-card" onClick={() => setService(label)}>{label}<ChevronRight /></Button>)}
+      <div className="wallet-section-heading"><h2>Επίκαιρες υπηρεσίες</h2><Button variant="ghost" className="wallet-small-link" onClick={() => setService("Όλες οι υπηρεσίες")}>Όλες οι υπηρεσίες<ChevronRight /></Button></div>
+      <div className="wallet-tab-row">
+        {["Έκδοση Προσωπικού αριθμού", "Εθνικό Μητρώο Επικοινωνίας", "Βεβαίωση Επιλεξιμότητας"].map((label, i) => <Button key={label} variant="outline" className="wallet-tab" onClick={() => setService(label)}><span>{i + 1}. {label}</span></Button>)}
       </div>
     </section>
     <div className="px-4 pt-5 text-[12px] leading-relaxed text-wallet-label">Ανεπίσημη επίδειξη. Δεν αποτελεί αποδεικτικό ταυτότητας και δεν συνδέεται με κρατικές υπηρεσίες.</div>
