@@ -22,7 +22,7 @@ export function AppFrame({ children, className = "", showBack = false, wide = fa
         {!document && <header className="flex h-16 items-center gap-3 px-4">
           {showBack ? <Button asChild variant="ghost" size="icon" className="wallet-icon"><Link to="/" aria-label="Επιστροφή στο πορτοφόλι"><ArrowLeft /></Link></Button> : <Button variant="ghost" size="icon" className="wallet-icon" aria-label="Μενού" aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}><Menu /></Button>}
           <Link to="/" className="wallet-wordmark" aria-label="Πορτοφόλι επίδειξης">gov<span>.gr</span></Link>
-          <span className="wallet-maigov ml-auto"><BotBubble />m<b>Ai</b>gov</span>
+          <span className="wallet-maigov ml-auto"><BotBubble /><span>m<b>Ai</b>gov</span></span>
           <Button asChild variant="ghost" size="icon" className="wallet-inbox"><Link to="/promo" aria-label="Εισερχόμενα"><Mail /></Link></Button>
         </header>}
         {menuOpen && <nav className="border-y border-wallet-line px-4 py-3" aria-label="Μενού πορτοφολιού">
