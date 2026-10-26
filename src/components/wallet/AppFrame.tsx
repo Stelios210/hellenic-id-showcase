@@ -9,7 +9,6 @@ export function AppFrame({ children, className = "", showBack = false, wide = fa
   return (
     <div className="min-h-screen bg-wallet-background font-promo text-wallet-ink">
       <div className={cn("wallet-shell mx-auto min-h-screen w-full", wide ? "max-w-[980px]" : "max-w-[520px]")}>
-        <div className="wallet-demo">ΑΝΕΠΙΣΗΜΗ ΕΠΙΔΕΙΞΗ · ΕΝΔΕΙΚΤΙΚΑ ΕΓΓΡΑΦΑ</div>
         {!document && <header className="flex h-16 items-center gap-3 px-4">
           {showBack ? <Button asChild variant="ghost" size="icon" className="wallet-icon"><Link to="/" aria-label="Επιστροφή στο πορτοφόλι"><ArrowLeft /></Link></Button> : <Button variant="ghost" size="icon" className="wallet-icon" aria-label="Μενού" aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}><Menu /></Button>}
           <Link to="/" className="wallet-wordmark" aria-label="Πορτοφόλι επίδειξης">gov<span>.gr</span><small> Wallet</small></Link>
