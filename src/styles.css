@@ -359,22 +359,12 @@
 .wallet-tab:hover { background: var(--wallet-shell); color: var(--wallet-ink); }
 .wallet-tab small { font-size: 12px; color: var(--wallet-label); }
 
-.wallet-dotted {
-  background-color: var(--wallet-background);
+.wallet-dotted, .wallet-dotted .wallet-shell {
   background-image:
-    radial-gradient(circle at center, color-mix(in oklch, var(--wallet-accent) 38%, transparent) 1.1px, transparent 1.6px),
-    radial-gradient(circle at center, color-mix(in oklch, var(--wallet-ink) 10%, transparent) 0.9px, transparent 1.4px);
-  background-size: 9px 9px, 9px 9px;
-  background-position: 0 0, 4.5px 4.5px;
+    radial-gradient(circle at center, color-mix(in oklch, var(--wallet-accent) 45%, transparent) 1.2px, transparent 1.8px),
+    radial-gradient(circle at center, color-mix(in oklch, var(--wallet-ink) 14%, transparent) 1px, transparent 1.6px);
+  background-size: 10px 10px, 10px 10px;
+  background-position: 0 0, 5px 5px;
   background-attachment: fixed;
-  -webkit-mask-image: none;
 }
-.wallet-dotted::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 0;
-  background: linear-gradient(180deg, var(--wallet-background) 0%, color-mix(in oklch, var(--wallet-background) 55%, transparent) 35%, transparent 70%);
-}
-:where(.wallet-dotted > *) { position: relative; z-index: 1; }
+.wallet-dotted .wallet-band { background: color-mix(in oklch, var(--wallet-band) 55%, transparent); }
