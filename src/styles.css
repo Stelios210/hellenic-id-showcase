@@ -377,4 +377,4 @@
   z-index: 0;
   background: linear-gradient(180deg, var(--wallet-background) 0%, color-mix(in oklch, var(--wallet-background) 55%, transparent) 35%, transparent 70%);
 }
-.wallet-dotted > * { position: relative; z-index: 1; }
+:where(.wallet-dotted > *) { position: relative; z-index: 1; }
