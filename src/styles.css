@@ -367,8 +367,8 @@
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background-image: radial-gradient(circle, color-mix(in oklch, var(--wallet-accent) 55%, transparent) 1.1px, transparent 1.7px);
-  background-size: 7px 7px;
+  background-image: radial-gradient(circle, color-mix(in oklch, var(--wallet-accent) 55%, transparent) 0.9px, transparent 1.4px);
+  background-size: 5px 5px;
   -webkit-mask-image:
     radial-gradient(120% 22% at 30% 33%, black 0%, transparent 70%),
     radial-gradient(90% 18% at 85% 52%, black 0%, transparent 70%),
