@@ -19,12 +19,15 @@ function TicketIcon() {
 }
 function MyAutoIcon() {
   return <svg viewBox="0 0 48 48" aria-hidden="true">
-    <path className="wallet-svc-myauto" d="M24 4c11 0 20 8 20 18s-9 18-20 18c-2 0-4-.3-5.8-.8L10 43l1.6-6.2C7.4 33.4 4 28 4 22 4 12 13 4 24 4z" />
-    <text x="24" y="21" textAnchor="middle" fontSize="14" fontWeight="800" className="wallet-svc-text">my</text>
+    <path className="wallet-svc-myauto" d="M14 3.5h20c6.1 0 11 4.9 11 11v11.5c0 6.1-4.9 11-11 11H22.5l-9.5 7 2.6-7.8C9 34.8 3 30.2 3 23.5v-9C3 8.4 7.9 3.5 14 3.5z" />
+    <text x="13" y="24.5" textAnchor="middle" fontSize="12" fontWeight="800" className="wallet-svc-text">my</text>
     <g className="wallet-svc-text">
-      <path d="M15 33c.6-2.4 1.8-5 3-5h12c1.2 0 2.4 2.6 3 5z" />
-      <path d="M13 34a1.5 1.5 0 0 1 1.5-1.5h19A1.5 1.5 0 0 1 35 34v3h-2.5v1.5a1.5 1.5 0 0 1-3 0V37h-11v1.5a1.5 1.5 0 0 1-3 0V37H13z" />
+      <path d="M25.5 33.5v-1.6c0-1.4.9-2.6 2.3-3l2.1-.6 2.5-3.1c.8-1 2-1.6 3.3-1.6h3.2c1.3 0 2.5.6 3.3 1.6l2.5 3.1 2.1.6c1.4.4 2.3 1.6 2.3 3v1.6z" />
+      <circle cx="30.5" cy="34.5" r="2.8" />
+      <circle cx="42" cy="34.5" r="2.8" />
     </g>
+    <circle cx="30.5" cy="34.5" r="1.1" className="wallet-svc-myauto" />
+    <circle cx="42" cy="34.5" r="1.1" className="wallet-svc-myauto" />
   </svg>;
 }
 function InsuranceIcon() {
