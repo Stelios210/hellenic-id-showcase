@@ -10,30 +10,27 @@ const inbox = [
 
 function TicketIcon() {
   return <svg viewBox="0 0 48 48" aria-hidden="true">
-    <path className="wallet-svc-icon-fill" d="M4 14a3 3 0 0 1 3-3h34a3 3 0 0 1 3 3v6a4 4 0 0 0 0 8v6a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-6a4 4 0 0 0 0-8z" />
-    <g className="wallet-svc-icon-cut">
-      <path d="M32 13v4M32 22v4M32 31v4" strokeWidth="2.5" strokeLinecap="round" fill="none" />
-      <rect x="9" y="19" width="14" height="4" rx="2" />
-      <rect x="9" y="26" width="9" height="4" rx="2" />
+    <g fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" strokeLinecap="round">
+      <path d="M8 20 24 11l2.5 4a3.5 3.5 0 0 0 4.8 1.3L34 20 20 28l-2.5-4a3.5 3.5 0 0 0-4.8-1.3z" />
+      <path d="M14 26h24v4a4 4 0 0 0 0 8v4H14v-4a4 4 0 0 0 0-8z" />
+      <path d="M20 31h12M20 36h8" />
     </g>
   </svg>;
 }
 function MyAutoIcon() {
   return <svg viewBox="0 0 48 48" aria-hidden="true">
-    <g className="wallet-svc-icon-fill">
-      <path d="M10 22c1-4 3-9 5-9h18c2 0 4 5 5 9z" />
-      <path d="M6 24a2 2 0 0 1 2-2h32a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-2v3a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2v-3H16v3a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2v-3H8a2 2 0 0 1-2-2z" />
-    </g>
-    <g className="wallet-svc-icon-cut">
-      <rect x="13" y="15" width="22" height="5" rx="2" />
-      <circle cx="13" cy="27" r="2" />
-      <circle cx="35" cy="27" r="2" />
+    <path className="wallet-svc-myauto" d="M24 4c11 0 20 8 20 18s-9 18-20 18c-2 0-4-.3-5.8-.8L10 43l1.6-6.2C7.4 33.4 4 28 4 22 4 12 13 4 24 4z" />
+    <text x="24" y="21" textAnchor="middle" fontSize="14" fontWeight="800" className="wallet-svc-text">my</text>
+    <g className="wallet-svc-text">
+      <path d="M15 33c.6-2.4 1.8-5 3-5h12c1.2 0 2.4 2.6 3 5z" />
+      <path d="M13 34a1.5 1.5 0 0 1 1.5-1.5h19A1.5 1.5 0 0 1 35 34v3h-2.5v1.5a1.5 1.5 0 0 1-3 0V37h-11v1.5a1.5 1.5 0 0 1-3 0V37H13z" />
     </g>
   </svg>;
 }
 function InsuranceIcon() {
+  const c = ["wallet-hex-1","wallet-hex-2","wallet-hex-3","wallet-hex-4","wallet-hex-5","wallet-hex-6"];
   return <svg viewBox="0 0 48 48" aria-hidden="true">
-    <path className="wallet-svc-icon-fill" d="M24 6c-9 0-16 7-16 15 0 .8.6 1.4 1.4 1.3a3.5 3.5 0 0 1 6.2 0 1.4 1.4 0 0 0 2.5 0 3.5 3.5 0 0 1 5.9-.7V32a4 4 0 0 1-8 0v-.6a2 2 0 0 0-4 0v.6a8 8 0 0 0 16 0V21.6a3.5 3.5 0 0 1 5.9.7 1.4 1.4 0 0 0 2.5 0 3.5 3.5 0 0 1 6.2 0c.8.1 1.4-.5 1.4-1.3C40 13 33 6 24 6z" />
+    {c.map((cls, i) => <path key={cls} className={cls} d="M24 24 L24 4 L41.3 14 Z" transform={`rotate(${i * 60} 24 24)`} />)}
   </svg>;
 }
 import { AppFrame } from "@/components/wallet/AppFrame";
