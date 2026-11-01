@@ -385,3 +385,4 @@
 .wallet-svc-car { fill: var(--wallet-myauto); stroke: var(--wallet-paper); stroke-width: 1.4; stroke-linejoin: round; }
 .wallet-service:nth-child(2) .wallet-service-icon { border: none; box-shadow: none; }
 .wallet-service:nth-child(2) .wallet-service-icon svg { width: 40px; height: 40px; }
+.wallet-service:nth-child(1) .wallet-service-icon { border: 2px solid var(--wallet-shell); }

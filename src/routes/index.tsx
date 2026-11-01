@@ -10,10 +10,12 @@ const inbox = [
 
 function TicketIcon() {
   return <svg viewBox="0 0 48 48" aria-hidden="true">
-    <g fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" strokeLinecap="round">
-      <path d="M8 20 24 11l2.5 4a3.5 3.5 0 0 0 4.8 1.3L34 20 20 28l-2.5-4a3.5 3.5 0 0 0-4.8-1.3z" />
-      <path d="M14 26h24v4a4 4 0 0 0 0 8v4H14v-4a4 4 0 0 0 0-8z" />
-      <path d="M20 31h12M20 36h8" />
+    <g stroke="var(--wallet-shell)" strokeWidth="2.6" strokeLinejoin="round" strokeLinecap="round">
+      <rect x="21" y="25" width="20" height="12" rx="2.5" fill="var(--wallet-paper)" />
+      <g transform="rotate(14 18 21)">
+        <rect x="8" y="8" width="20" height="27" rx="2.5" fill="var(--wallet-paper)" />
+        <rect x="12.5" y="12.5" width="11" height="8" fill="none" />
+      </g>
     </g>
   </svg>;
 }
