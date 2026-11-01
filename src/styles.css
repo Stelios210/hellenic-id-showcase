@@ -382,3 +382,5 @@
   opacity: .55;
 }
 .wallet-dotted .wallet-band { background: color-mix(in oklch, var(--wallet-band) 60%, transparent); }
+.wallet-svc-car { fill: var(--wallet-myauto); stroke: var(--wallet-paper); stroke-width: 1.4; stroke-linejoin: round; }
+.wallet-service:nth-child(2) .wallet-service-icon { border: 2px solid var(--wallet-shell); }
