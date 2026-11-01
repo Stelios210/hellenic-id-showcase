@@ -21,7 +21,7 @@ function MyAutoIcon() {
   return <svg viewBox="0 0 48 48" aria-hidden="true">
     <path className="wallet-svc-myauto" d="M21 4a15 15 0 1 1-6.2 28.7L9.5 37.5l1.2-7.3A15 15 0 0 1 21 4z" />
     <text x="21" y="23.5" textAnchor="middle" fontSize="13" fontWeight="700" className="wallet-svc-text">my</text>
-    <g className="wallet-svc-car">
+    <g className="wallet-svc-car" transform="translate(-4 -5)">
       <path d="M26 39.5v-3.2c0-1.3.9-2.4 2.2-2.7l2-.5 2.6-3.3c.8-1 2-1.6 3.3-1.6h3.4c1.3 0 2.5.6 3.3 1.6l2.6 3.3 .6.2c.9.3 1.5 1.2 1.5 2.2v4z" />
       <path className="wallet-svc-text" stroke="none" d="M32.4 32.9l1.9-2.4c.4-.5 1-.8 1.7-.8h1.6v3.2zM39.1 29.7h1.4c.7 0 1.3.3 1.7.8l1.9 2.4h-5z" />
       <circle cx="31" cy="40" r="2.7" />
