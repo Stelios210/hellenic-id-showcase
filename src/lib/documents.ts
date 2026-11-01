@@ -1,5 +1,5 @@
-export type DocTone = "id" | "licence";
-export type DocumentId = "tautotita" | "adeia";
+export type DocTone = "id";
+export type DocumentId = "tautotita";
 
 export type WalletField = { label: string; value: string };
 
@@ -44,19 +44,6 @@ export const documents: WalletDocument[] = [
     secondaryValue: "14/06/2018",
     fields: [...holderFields, { label: "ΟΝΟΜΑ ΠΑΤΕΡΑ", value: "ΑΝΤΩΝΙΟΣ" }],
     qrPayload: "GR-ID|PM150906|PAPADOPOULOS|PETROS|1976-05-31|SIG-9F4C2A7E",
-  },
-  {
-    id: "adeia",
-    tone: "licence",
-    label: "Άδεια οδήγησης",
-    title: "Άδεια Οδήγησης",
-    heading: ["Άδεια οδήγησης"],
-    primaryLabel: "Αριθμός άδειας:",
-    primaryValue: "010023465",
-    secondaryLabel: "Ισχύς μέχρι:",
-    secondaryValue: "23/05/2065",
-    fields: [...holderFields, { label: "ΗΜ. ΓΕΝΝΗΣΗΣ (DATE OF BIRTH)", value: "31/05/1976" }],
-    qrPayload: "GR-DL|010023465|PAPADOPOULOS|PETROS|1976-05-31|SIG-3B81D502",
   },
 ];
 
