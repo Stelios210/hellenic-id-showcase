@@ -12,7 +12,7 @@ function makeRouter() {
 }
 
 describe("App routing", () => {
-  it.each(["/", "/promo", "/eggrafo/tautotita", "/qr/adeia"])("matches a page for %s", (path) => {
+  it.each(["/", "/promo", "/eggrafo/tautotita", "/qr/tautotita"])("matches a page for %s", (path) => {
     const matches = makeRouter().matchRoutes(path);
 
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
@@ -34,19 +34,9 @@ describe("Wallet documents", () => {
     ]);
   });
 
-  it("carries the sample driving licence exactly as briefed", () => {
-    const licence = getDocument("adeia");
-
-    expect(licence?.primaryValue).toBe("010023465");
-    expect(licence?.secondaryValue).toBe("23/05/2065");
-    expect(licence?.fields.at(-1)).toEqual({
-      label: "ΗΜ. ΓΕΝΝΗΣΗΣ (DATE OF BIRTH)",
-      value: "31/05/1976",
-    });
-  });
-
-  it("serves only the two demo documents and nothing else", () => {
-    expect(documents.map((doc) => doc.id)).toEqual(["tautotita", "adeia"]);
+  it("serves only the demo identity card and nothing else", () => {
+    expect(documents.map((doc) => doc.id)).toEqual(["tautotita"]);
+    expect(getDocument("adeia")).toBeUndefined();
     expect(getDocument("unknown")).toBeUndefined();
     expect(getDocument(undefined)).toBeUndefined();
   });

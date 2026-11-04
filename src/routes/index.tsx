@@ -45,10 +45,10 @@ import { documents } from "@/lib/documents";
 
 export const Route = createFileRoute("/")({
   head: () => ({ meta: [
-    { title: "Πορτοφόλι επίδειξης — Ταυτότητα & Άδεια οδήγησης" },
-    { name: "description", content: "Ανεπίσημο ελληνικό πορτοφόλι επίδειξης με δύο ενδεικτικά έγγραφα." },
-    { property: "og:title", content: "Πορτοφόλι επίδειξης — Ταυτότητα & Άδεια οδήγησης" },
-    { property: "og:description", content: "Ανεπίσημο ελληνικό πορτοφόλι με ενδεικτικά έγγραφα, χωρίς σύνδεση με το gov.gr." },
+    { title: "Πορτοφόλι επίδειξης — Δελτίο ταυτότητας" },
+    { name: "description", content: "Ανεπίσημο ελληνικό πορτοφόλι επίδειξης με ένα ενδεικτικό έγγραφο." },
+    { property: "og:title", content: "Πορτοφόλι επίδειξης — Δελτίο ταυτότητας" },
+    { property: "og:description", content: "Ανεπίσημο ελληνικό πορτοφόλι με ενδεικτικό έγγραφο, χωρίς σύνδεση με το gov.gr." },
     { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
   ] }), component: WalletHome,
 });
@@ -94,6 +94,6 @@ function WalletHome() {
     </section>
     <div className="px-4 pt-5 text-[12px] leading-relaxed text-wallet-label">Ανεπίσημη επίδειξη. Δεν αποτελεί αποδεικτικό ταυτότητας και δεν συνδέεται με κρατικές υπηρεσίες.</div>
     <Button className="wallet-add" size="icon" aria-label="Προσθήκη εγγράφου" onClick={() => setService("Προσθήκη εγγράφου")}><Plus /></Button>
-    <Dialog open={service !== null} onOpenChange={open => {if (!open) setService(null);}}><DialogContent><DialogTitle>{service}</DialogTitle><DialogDescription>Η υπηρεσία δεν είναι διαθέσιμη στην ανεπίσημη επίδειξη. Περιλαμβάνονται μόνο δύο ενδεικτικά έγγραφα, χωρίς κρατική σύνδεση.</DialogDescription></DialogContent></Dialog>
+    <Dialog open={service !== null} onOpenChange={open => {if (!open) setService(null);}}><DialogContent><DialogTitle>{service}</DialogTitle><DialogDescription>Η υπηρεσία δεν είναι διαθέσιμη στην ανεπίσημη επίδειξη. Περιλαμβάνεται μόνο ένα ενδεικτικό έγγραφο, χωρίς κρατική σύνδεση.</DialogDescription></DialogContent></Dialog>
   </AppFrame>;
 }
