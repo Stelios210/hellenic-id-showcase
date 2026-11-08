@@ -21,13 +21,19 @@ export type WalletDocument = {
   qrPayload: string;
 };
 
-export const holder = { name: "Πέτρος Παπαδόπουλος", initials: "ΠΠ" };
+export const holder = { name: "Αστέριος Ταουσιανής", initials: "ΑΤ" };
 
 const holderFields: WalletField[] = [
-  { label: "ΕΠΩΝΥΜΟ", value: "ΠΑΠΑΔΟΠΟΥΛΟΣ" },
-  { label: "SURNAME", value: "PAPADOPOULOS" },
-  { label: "ΟΝΟΜΑ", value: "ΠΕΤΡΟΣ" },
-  { label: "GIVEN NAME", value: "PETROS" },
+  { label: "ΕΠΩΝΥΜΟ", value: "ΤΑΟΥΣΙΑΝΗΣ" },
+  { label: "SURNAME", value: "TAOUSIANIS" },
+  { label: "ΟΝΟΜΑ", value: "ΑΣΤΕΡΙΟΣ" },
+  { label: "GIVEN NAME", value: "ASTERIOS" },
+  { label: "ΟΝΟΜΑ ΠΑΤΕΡΑ", value: "ΧΡΗΣΤΟΣ" },
+  { label: "FATHER’S NAME", value: "CHRISTOS" },
+  { label: "ΟΝΟΜΑ ΜΗΤΕΡΑΣ (MOTHER’S NAME)", value: "ΧΡΥΣΟΥΛΑ" },
+  { label: "ΗΜ. ΓΕΝΝΗΣΗΣ (DATE OF BIRTH)", value: "25/04/2008" },
+  { label: "ΤΟΠΟΣ ΓΕΝΝΝΗΣΗΣ (PLACE OF BIRTH)", value: "ΘΕΣΣΑΛΟΝΙΚΗ" },
+  { label: "ΑΡΧΗ ΕΚΔΟΣΗΣ (ISSUANCE OFFICE)", value: "Τ.Α. ΠΥΛΑΙΑΣ-ΧΟΡΤΙΑΤΗ" },
 ];
 
 /** Everything here is sample data for the demo — no real person or document. */
@@ -42,8 +48,8 @@ export const documents: WalletDocument[] = [
     primaryValue: "ΠΜ 150906",
     secondaryLabel: "Ημ. Έκδοσης:",
     secondaryValue: "14/06/2018",
-    fields: [...holderFields, { label: "ΟΝΟΜΑ ΠΑΤΕΡΑ", value: "ΑΝΤΩΝΙΟΣ" }],
-    qrPayload: "GR-ID|PM150906|PAPADOPOULOS|PETROS|1976-05-31|SIG-9F4C2A7E",
+    fields: holderFields,
+    qrPayload: `UNOFFICIAL-DEMO|PM150906|${holderFields.map(field => field.value).join("|")}`,
   },
 ];
 

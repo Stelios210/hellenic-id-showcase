@@ -26,11 +26,16 @@ describe("Wallet documents", () => {
     expect(id?.primaryValue).toBe("ΠΜ 150906");
     expect(id?.secondaryValue).toBe("14/06/2018");
     expect(id?.fields.map((field) => field.value)).toEqual([
-      "ΠΑΠΑΔΟΠΟΥΛΟΣ",
-      "PAPADOPOULOS",
-      "ΠΕΤΡΟΣ",
-      "PETROS",
-      "ΑΝΤΩΝΙΟΣ",
+      "ΤΑΟΥΣΙΑΝΗΣ",
+      "TAOUSIANIS",
+      "ΑΣΤΕΡΙΟΣ",
+      "ASTERIOS",
+      "ΧΡΗΣΤΟΣ",
+      "CHRISTOS",
+      "ΧΡΥΣΟΥΛΑ",
+      "25/04/2008",
+      "ΘΕΣΣΑΛΟΝΙΚΗ",
+      "Τ.Α. ΠΥΛΑΙΑΣ-ΧΟΡΤΙΑΤΗ",
     ]);
   });
 
