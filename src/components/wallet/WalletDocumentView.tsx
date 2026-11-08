@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useState } from "react";
-import { ArrowLeft, Copy, Eye, EyeOff, MoreVertical, QrCode, ScanLine, Wallet } from "lucide-react";
+import { ArrowLeft, Copy, Eye, EyeOff, FileText, MoreVertical, QrCode, ScanLine, Wallet } from "lucide-react";
 import { toast } from "sonner";
 import portrait from "@/assets/portrait.jpg";
 import { Button } from "@/components/ui/button";
