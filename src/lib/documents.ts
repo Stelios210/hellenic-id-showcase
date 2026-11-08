@@ -32,7 +32,7 @@ const holderFields: WalletField[] = [
   { label: "FATHER’S NAME", value: "CHRISTOS" },
   { label: "ΟΝΟΜΑ ΜΗΤΕΡΑΣ (MOTHER’S NAME)", value: "ΧΡΥΣΟΥΛΑ" },
   { label: "ΗΜ. ΓΕΝΝΗΣΗΣ (DATE OF BIRTH)", value: "25/04/2008" },
-  { label: "ΤΟΠΟΣ ΓΕΝΝΝΗΣΗΣ (PLACE OF BIRTH)", value: "ΘΕΣΣΑΛΟΝΙΚΗ" },
+  { label: "ΤΟΠΟΣ ΓΕΝΝΗΣΗΣ (PLACE OF BIRTH)", value: "ΘΕΣΣΑΛΟΝΙΚΗ" },
   { label: "ΑΡΧΗ ΕΚΔΟΣΗΣ (ISSUANCE OFFICE)", value: "Τ.Α. ΠΥΛΑΙΑΣ-ΧΟΡΤΙΑΤΗ" },
 ];
 
