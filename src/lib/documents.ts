@@ -21,19 +21,19 @@ export type WalletDocument = {
   qrPayload: string;
 };
 
-export const holder = { name: "Αστέριος Ταουσιανής", initials: "ΑΤ" };
+export const holder = { name: "Πέτρος Παπαδόπουλος", initials: "ΠΠ" };
 
 const holderFields: WalletField[] = [
-  { label: "ΕΠΩΝΥΜΟ", value: "ΤΑΟΥΣΙΑΝΗΣ" },
-  { label: "SURNAME", value: "TAOUSIANIS" },
-  { label: "ΟΝΟΜΑ", value: "ΑΣΤΕΡΙΟΣ" },
-  { label: "GIVEN NAME", value: "ASTERIOS" },
-  { label: "ΟΝΟΜΑ ΠΑΤΕΡΑ", value: "ΧΡΗΣΤΟΣ" },
-  { label: "FATHER’S NAME", value: "CHRISTOS" },
-  { label: "ΟΝΟΜΑ ΜΗΤΕΡΑΣ (MOTHER’S NAME)", value: "ΧΡΥΣΟΥΛΑ" },
-  { label: "ΗΜ. ΓΕΝΝΗΣΗΣ (DATE OF BIRTH)", value: "25/04/2008" },
-  { label: "ΤΟΠΟΣ ΓΕΝΝΗΣΗΣ (PLACE OF BIRTH)", value: "ΘΕΣΣΑΛΟΝΙΚΗ" },
-  { label: "ΑΡΧΗ ΕΚΔΟΣΗΣ (ISSUANCE OFFICE)", value: "Τ.Α. ΠΥΛΑΙΑΣ-ΧΟΡΤΙΑΤΗ" },
+  { label: "ΕΠΩΝΥΜΟ", value: "ΠΑΠΑΔΟΠΟΥΛΟΣ" },
+  { label: "SURNAME", value: "PAPADOPOULOS" },
+  { label: "ΟΝΟΜΑ", value: "ΠΕΤΡΟΣ" },
+  { label: "GIVEN NAME", value: "PETROS" },
+  { label: "ΟΝΟΜΑ ΠΑΤΕΡΑ", value: "ΑΝΤΩΝΙΟΣ" },
+  { label: "FATHER’S NAME", value: "ANTONIOS" },
+  { label: "ΟΝΟΜΑ ΜΗΤΕΡΑΣ (MOTHER’S NAME)", value: "ΜΑΡΙΑ" },
+  { label: "ΗΜ. ΓΕΝΝΗΣΗΣ (DATE OF BIRTH)", value: "31/05/1976" },
+  { label: "ΤΟΠΟΣ ΓΕΝΝΗΣΗΣ (PLACE OF BIRTH)", value: "ΑΘΗΝΑ" },
+  { label: "ΑΡΧΗ ΕΚΔΟΣΗΣ (ISSUANCE OFFICE)", value: "Τ.Α. ΔΕΙΓΜΑΤΟΣ" },
 ];
 
 /** Everything here is sample data for the demo — no real person or document. */
