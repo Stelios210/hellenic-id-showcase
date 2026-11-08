@@ -40,9 +40,13 @@ export function WalletDocumentView({ doc }: { doc: WalletDocument }) {
     <div className="relative px-6 pt-12">
       <WalletPattern />
       <div className="relative">
-        <div className="grid grid-cols-2 gap-3">
+        <div className="grid grid-cols-3 gap-3">
           <Button className="wallet-apple-button" onClick={() => setWalletInfo(true)}><Wallet /><span>Προσθήκη στο<br/><b>Wallet</b></span></Button>
           <Button asChild className="wallet-paper-button"><Link to="/qr/$id" params={{id:doc.id}}><ScanLine /><span>Quick Scan</span></Link></Button>
+          <Button className="wallet-paper-button" onClick={() => toast.info("Η αντιγραφή PDF δεν είναι διαθέσιμη στην επίδειξη.")}>
+            <span className="relative inline-flex"><span className="absolute -top-2 -left-2 text-[8px] font-bold uppercase leading-none">pdf</span><FileText /></span>
+            <span>Αντιγραφή<br/><b>PDF</b></span>
+          </Button>
         </div>
         <Button asChild className="wallet-paper-button mt-3 w-full"><Link to="/qr/$id" params={{id:doc.id}}><QrCode /><span>Προβολή <b>QR κωδικού</b></span></Link></Button>
         {hidden && <Button className="wallet-paper-button mt-4 w-full" onClick={() => setHidden(false)}><Eye />Εμφάνιση στοιχείων</Button>}
